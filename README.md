@@ -712,30 +712,6 @@ if error_encountered:
 
 ---
 
-## Blog Post
-
-For a comprehensive deep-dive into this topic with detailed analysis, see:
-
-📝 **[Direct Function Calls vs Agentic Tool Frameworks — When to Use Which?](./BLOG_POST.md)**
-
-This 5000+ word article covers:
-- Architectural patterns and trade-offs
-- Real performance metrics from this project
-- When to migrate between approaches
-- Monitoring and observability strategies
-- Production deployment considerations
-
----
-
-## Further Reading
-
-- **[Blog Post: Direct vs Agentic Workflows](./BLOG_POST.md)** - Comprehensive guide with real metrics and decision frameworks
-- [Anthropic: Tool Use](https://docs.anthropic.com/en/docs/build-a-system-prompt-for-claude)
-- [OpenAI: Function Calling](https://platform.openai.com/docs/guides/function-calling)
-- [LangChain: Agents](https://python.langchain.com/docs/modules/agents/)
-- [ReAct: Synergizing Reasoning and Acting in Language Models](https://arxiv.org/abs/2210.03629)
-- [LLM Agent Patterns and Architectures](https://www.anthropic.com/research)
-
 ## Technologies Used
 
 - **Python 3.13.3** - Core language
@@ -773,24 +749,6 @@ From processing `Vamsi_Krishna_Resume.pdf`:
 **Processing 10,000 documents:**
 - Direct: 4.4 hours, $8 total cost
 - Agentic: 75+ hours, $1,800 total cost
-
----
-
-## License
-
-MIT License - See LICENSE file for details
-
-## Contributing
-
-Contributions are welcome! Please fork the repository and submit a pull request.
-
-## Support & Questions
-
-For questions or issues:
-1. Check the [Blog Post](./BLOG_POST.md) for detailed explanations
-2. Review the example code in `direct_workflow/` and `agentic_workflow/`
-3. Run the tests to see implementation details: `pytest tests/ -v`
-4. Open an issue on GitHub
 
 ---
 
