@@ -1,0 +1,26 @@
+{
+  "document_type": "RESUME",
+  "title": "RESUME Document",
+  "summary": "Vamsi Krishna is a Lead Software Engineer with 9+ years of experience in cloud-native applications and CI/CD pipelines. He is skilled in AWS services, Jenkins, Docker, Kubernetes, Node.js, React, and security measures like OPA and Istio. In his current role at S&P Global, he achieved uptime >99.9%, reduced deployment time by 40%, improved security by 30%, and lowered AWS costs by 20%. His experience includes work at FactSet Systems and Cognizant, and he holds a Bachelor's degree from JNTU, with a recent Cloud Computing certification from Humber College.",
+  "classification": {
+    "document_type": "RESUME",
+    "confidence": 0.92,
+    "category": "HR",
+    "subcategory": "RESUME"
+  },
+  "key_entities": [
+    "candidate_name",
+    "professional_title",
+    "years_of_experience",
+    "key_skills"
+  ],
+  "metadata_fields": {
+    "candidate_name": "Vamsi Krishna",
+    "professional_title": "Lead Software Engineer",
+    "years_of_experience": "9+",
+    "key_skills": "AWS, DevOps, Cloud Architecture, Kubernetes, Docker"
+  },
+  "text_length": 2359,
+  "processing_time_seconds": 1.591628074645996,
+  "extracted_at": "2025-11-27T14:19:58.999282"
+}
